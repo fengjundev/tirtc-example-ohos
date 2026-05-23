@@ -1,0 +1,10 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "tirtc-example-ohos",
+  "version": "0.1.0",
+  "description": "TiRTC AV OHOS public example",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "tirtc-av": "0.1.0-alpha.3"
+  }
+}
