@@ -22,18 +22,6 @@
   },
   "modules": [
     {
-      "name": "av",
-      "srcPath": "../../av",
-      "targets": [
-        {
-          "name": "default",
-          "applyToProducts": [
-            "default"
-          ]
-        }
-      ]
-    },
-    {
       "name": "entry",
       "srcPath": "./entry",
       "targets": [
