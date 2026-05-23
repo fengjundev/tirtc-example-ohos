@@ -3,6 +3,6 @@
   "name": "entry",
   "version": "0.1.0",
   "dependencies": {
-    "tirtc-av": "file:../../../av"
+    "tirtc-av": "0.1.0-alpha.3"
   }
 }
